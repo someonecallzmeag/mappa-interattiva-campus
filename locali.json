@@ -1,0 +1,8 @@
+[
+    { "id": "edificio-uffici", "nome": "Uffici Amministrativi" },
+    { "id": "edificio-aule", "nome": "Edificio Aule" },
+    { "id": "edificio-laboratori", "nome": "Edificio Laboratori"},
+    { "id": "edificio-mensa", "nome": "Edificio Mensa"},
+    { "id": "edificio-palestra", "nome": "Edificio Palestra"},
+    { "id": "edificio-biblioteca", "nome": "Edificio Biblioteca"}
+]
