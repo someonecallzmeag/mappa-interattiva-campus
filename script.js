@@ -54,11 +54,3 @@ function selezionaDaMappa(idEdificio) {
 
     aggiornaEvidenziazione();
 }
-
-// Funzione di servizio per pulire la selezione precedente
-function rimuoviSelezionePrecedente() {
-    const edificioAttivo = document.querySelector(".attivo");
-    if (edificioAttivo) {
-        edificioAttivo.classList.remove("attivo");
-    }
-}
