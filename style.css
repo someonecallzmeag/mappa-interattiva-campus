@@ -67,10 +67,10 @@ select {
     stroke: #450a0a;
     stroke-width: 4px;
 }
-/*
+
 #layer-snodi{
     display: none;
-}*/
+}
 
 /* Stile per la linea del percorso dinamico (Serpentina in movimento) */
 .percorso-animato {
